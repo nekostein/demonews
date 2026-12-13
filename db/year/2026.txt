@@ -18807,6 +18807,8 @@
 1796774400^5801480^ROGUE SWORD Demo
 1796774400^5806930^Terrum DeepDrill Demo
 1796774400^5818340^层间回路 Demo
+1796860800^3106820^Rapta Demo
+1796860800^4125290^Archetypes Festival Demo
 1796860800^4337280^Explore the Universe 2175 Demo
 1796860800^4404160^Morbus: The Burden Of The Apothecary Demo
 1796860800^4457800^Tiny Tree Talk Demo
@@ -18814,12 +18816,17 @@
 1796860800^4718550^LANE-4: A Dystopian Programming Thriller Demo
 1796860800^4835890^Super Billards Maker Demo
 1796860800^5023560^Skapheim: The Tenth Realm Demo
+1796860800^5116060^Brute Tusk : Feral Demo
 1796860800^5125090^Road Diner Simulator Demo
 1796860800^5190500^EscapeNET Demo
 1796860800^5230600^Organized Chaos Demo
 1796860800^5330290^Eternal Versus Demo
 1796860800^5389940^tri MI no Demo
+1796860800^5394050^Forest Keeper Lookout Demo
+1796860800^5409910^Money Trees Demo
 1796860800^5428440^这菜我一招秒了 Demo
+1796860800^5438030^Bird Feeder Demo
+1796860800^5438060^Rehab Roulette Demo
 1796860800^5442920^Padlova Street Demo
 1796860800^5462200^Dungeon Descent Demo
 1796860800^5467600^弹力全开 Demo
@@ -18834,22 +18841,28 @@
 1796860800^5546620^Purrfect Circuit Demo
 1796860800^5557360^Formula Rogue Demo
 1796860800^5564080^The Final Lane Demo
+1796860800^5567030^Tits And Tales Demo
 1796860800^5567920^Bust Knight Demo
 1796860800^5568980^Seduce, Breed, Conquer Demo
 1796860800^5575810^CRUSHMINO Demo
 1796860800^5583770^KOROBEAT Demo
+1796860800^5584990^Trouble's Brewing Demo
 1796860800^5588560^月依花恋 Demo
 1796860800^5589460^Generations Deep Demo
 1796860800^5591370^Pixel Xanxia Demo
+1796860800^5594270^Hirelings Demo
 1796860800^5595740^Sandcastle Kingdom Demo
 1796860800^5596980^Off-Road Chaos Demo
 1796860800^5597540^ZDSS: Zombie Drone Survival Show Demo
 1796860800^5603390^TOKUGI ARENA Demo
 1796860800^5604380^FYOF: I Swear I Didn't Download That Demo
 1796860800^5606690^Remote Shift: The Janitor Demo
+1796860800^5608590^The Last Egg Demo
 1796860800^5612900^Solitary Singleplayer Offline MMORPG Demo
+1796860800^5618080^Order Filled: A Trading Desk Story Demo
 1796860800^5619160^Una Sangre Demo
 1796860800^5622570^ScrapHeads Demo
+1796860800^5624850^Little Bookshop Demo
 1796860800^5628310^Animal Sokoban Endless Demo
 1796860800^5628920^otooni Demo
 1796860800^5632570^IN TO THE PLANET Demo
@@ -18861,24 +18874,38 @@
 1796860800^5647310^Old Man vs Mountain Demo
 1796860800^5651920^Oshi Knockout! Demo
 1796860800^5654060^Rubber Stamp Legend Demo
+1796860800^5657770^NERVUS Demo
 1796860800^5658190^Secret Flasher Manaka Demo
 1796860800^5660600^Story of Leaves Demo
 1796860800^5662070^Arcane Surge Demo
 1796860800^5664600^Primal Rush Demo
 1796860800^5665110^The Archivist: Afterword Demo
 1796860800^5668170^Critter Labz Demo
+1796860800^5669270^Overflow: Roguelite Network Builder Demo
 1796860800^5669650^Hidden Velvet Demo
+1796860800^5670280^MELD Demo
+1796860800^5672840^Mead & Embers: A Viking Tavern Demo
+1796860800^5676020^Desktop Climbers Demo
 1796860800^5678360^Primordian Demo
+1796860800^5680320^Çiğdem Demo
 1796860800^5680760^Tough Cookie: A Game About Cracking Fortune Cookies Demo
+1796860800^5680860^The Death Gathering Demo
 1796860800^5681010^Gamblero Demo
+1796860800^5681930^Idle Cosmos Clicker Demo
 1796860800^5685790^Crimson Haze Demo
 1796860800^5686280^Send More Squires Demo
+1796860800^5687010^Alone in the Nights Demo
 1796860800^5687120^Water Polo: Arcade World Cup Demo
+1796860800^5688140^Slime Reborn Demo
+1796860800^5689350^Dear Drizzle Demo
 1796860800^5691590^SNITCH Demo
 1796860800^5693540^Paws & Bolts Demo
 1796860800^5694350^Blind Golf with a Friend Demo
 1796860800^5696200^Your New Family Demo
 1796860800^5698680^VALTERION: THE LOST EARTH Demo
+1796860800^5699110^The Last Job 2 Demo
+1796860800^5699570^BrushHammer Miniature Painter VR Demo
+1796860800^5700220^Lab Leak Lovers Demo
 1796860800^5702300^SHOAL: One Among Many Demo
 1796860800^5702880^Knights & Nonsense Demo
 1796860800^5703040^Thalos Food Truck Demo
@@ -18887,6 +18914,8 @@
 1796860800^5707300^Techmak Classic Games Demo
 1796860800^5710690^Into The Wormhole Demo
 1796860800^5711620^Automotive Empire Demo
+1796860800^5711670^Drawing Impostor Demo
+1796860800^5711770^Last Chair Ramen Demo
 1796860800^5714890^1941: Stalin's Dream Demo
 1796860800^5716060^Star Voyager: Salvage & Shadows Demo
 1796860800^5716770^Slime Desk Demo
@@ -18894,17 +18923,30 @@
 1796860800^5731110^DON'T REWIND Demo
 1796860800^5731270^Break//Core Demo
 1796860800^5731280^Spark Chamber Demo
+1796860800^5731920^MatchMates Demo
 1796860800^5733580^BLACKOUT Demo
+1796860800^5733860^Wreckrail Express Demo
 1796860800^5736640^BandBoo! Demo
 1796860800^5745550^Flake It Demo
 1796860800^5761880^Garage Battle Demo
+1796860800^5763230^InkBrawl Demo
+1796860800^5763710^Competitive Colony Demo
 1796860800^5763770^Carbonation Crew: Tidy Up Together Demo
 1796860800^5764020^Corvin Monster Hunter Demo
+1796860800^5764790^Fearground: Monster Carnival Tycoon Demo
 1796860800^5766320^BONETOX Demo
 1796860800^5767520^Reverie Demo
+1796860800^5767650^TL;DR Demo
 1796860800^5769910^Mad Orbs Demo
+1796860800^5771810^绒毛精灵：放置好时光 Demo
+1796860800^5773260^Dark Kitchen Demo
 1796860800^5777470^Afterground: The Children Demo
 1796860800^5778990^Widget Engine Demo
+1796860800^5779370^The Gunner’s Campaign Demo
+1796860800^5782250^Hold On Demo
+1796860800^5783720^Skirmish Line Demo
+1796860800^5784340^Wizard on the Wall Demo
+1796860800^5788450^Wireburst: Vector Squadron Demo
 1796860800^5788930^阿瓦隆：第十三席觉醒 Demo
 1796860800^5789010^Adventure Trip: Amazing World 2 Collector's Edition Demo
 1796860800^5789060^Kingdom of Embers Demo
@@ -18915,19 +18957,309 @@
 1796860800^5791040^Vacation Paradise: Florida Collector's Edition Demo
 1796860800^5791080^Vacation Paradise: France Collector's Edition Demo
 1796860800^5791460^Code Brown: Protocol Demo
+1796860800^5791660^Speedrunle Demo
 1796860800^5793580^Beaver Kart Demo
 1796860800^5795990^Halls of Jötunn Demo
 1796860800^5797800^InnerQuest Demo
+1796860800^5798160^Hunker Down Dude! Demo
 1796860800^5799200^Unpaid Overtime Demo
 1796860800^5800040^IsoDead TD Demo
+1796860800^5800100^Forgotten Grounds Demo
+1796860800^5800280^RTS Outpost Demo
+1796860800^5801390^Civic Ledger Demo
 1796860800^5801660^Summer Under the Lemon Tree Demo
 1796860800^5802900^CUbear Demo
 1796860800^5803670^Sword Repair Shop Demo
 1796860800^5804250^Nail Studio Demo
+1796860800^5804430^The Last Shop in Town Demo
 1796860800^5804490^Skyfleet War Demo
+1796860800^5805440^EasyPiecey Demo
 1796860800^5805920^PinDonDracula Demo
 1796860800^5807220^Soulless: The forgotten Realm Demo
 1796860800^5807300^Dirt Ruckus Demo
+1796860800^5809710^One Last Grain Demo
+1796860800^5813710^Little Blacksmith Roy and the Stone Giants Demo
 1796860800^5815400^Dices golf Demo
+1796860800^5818480^Slime Strike! Demo
 1796860800^5818840^A Game About Pulling A Rope Demo
+1796860800^5819110^Hill Strider Demo
 1796860800^5819670^Flotsam Front Demo
+1796947200^2663180^Jolly Good: Tea and Scones Demo
+1796947200^4149050^TankRat Demo
+1796947200^4640400^Uncivilized Demo
+1796947200^4730080^Dash and Smash Demo
+1796947200^4911820^Fabulous Fool Demo
+1796947200^4947460^Demolitors Demo
+1796947200^5008520^EXODUS Demo
+1796947200^5055360^Old Kurgan Demo
+1796947200^5119490^Note Bounce – Sheet Music Game & Video Creator Demo
+1796947200^5126220^Pet.Net Demo
+1796947200^5143090^Stop The Fire: Apprentice Water Wizard Demo
+1796947200^5201950^Sketchbook Demo
+1796947200^5253040^CubeRPG Demo
+1796947200^5343430^Conversation Simulator Demo
+1796947200^5357580^Tategoi Demo
+1796947200^5376380^Doug's Playground Demo
+1796947200^5398700^Cosmic Holidays Demo
+1796947200^5433160^Get Home Or Get Divorced Demo
+1796947200^5462580^SonaCraft – Instrument Repair Demo
+1796947200^5488300^夜食 Midnight Snack Demo
+1796947200^5520570^Handymen Together Demo
+1796947200^5530370^Keep Rising Demo
+1796947200^5538910^UNDECLARED Demo
+1796947200^5544790^Seize Siege Demo
+1796947200^5547810^小坦克大作战 Tiny Tank Battle Demo
+1796947200^5550360^StreamDock Demo
+1796947200^5568980^Seduce, Breed, Conquer Demo
+1796947200^5571630^Still Above: Orbital Refuge Demo
+1796947200^5575090^Wood You Settle?! Demo
+1796947200^5578320^Kukata: Word of Ghosts Demo
+1796947200^5582210^Judicial Designer Demo
+1796947200^5602460^Fantasy Brothel Manager Demo
+1796947200^5606520^The Hole Wants More Demo
+1796947200^5610300^SPATHA Demo
+1796947200^5611900^Cards and Balls Demo
+1796947200^5617660^Echoes of Yesterday Demo
+1796947200^5619610^One More Shift Demo
+1796947200^5623620^Wonder Cabinet Demo
+1796947200^5623890^Galaxy Fighters: Clash of Elements Demo
+1796947200^5626320^Dead DayZ Demo
+1796947200^5629540^Idle Demon Lord III: Loot Market Demo
+1796947200^5629670^Beyond Lost Planets Demo
+1796947200^5630240^Dream AI Company Tycoon Demo
+1796947200^5637280^Runehold Demo
+1796947200^5639310^I Quit Demo
+1796947200^5644640^9R: Override Humanity Demo
+1796947200^5646460^Piano Movers Puzzle Demo
+1796947200^5650400^さすらい少女は風の吹くまま 体験版
+1796947200^5650560^Neuro-Market Demo
+1796947200^5651250^Slacking Off: Idle Cultivation demo
+1796947200^5653700^Tiny Winterville Demo
+1796947200^5654230^Polaris Demo
+1796947200^5656310^Mow & Grow Demo
+1796947200^5657260^Wavey Demo
+1796947200^5661760^Dice Clash RPG Demo
+1796947200^5663040^Block Heroes Demo
+1796947200^5663050^MAD: Mutually Assured Destruction Demo
+1796947200^5664560^Harmonious Chaos Demo
+1796947200^5667560^Wool Shop Demo
+1796947200^5669250^史莱姆供应商 Demo
+1796947200^5669280^DES: Hyperspace Racer Demo
+1796947200^5671140^Master of Treasure Demo
+1796947200^5672570^CombatBox: Reboot Demo
+1796947200^5681440^Tempt Fate Demo
+1796947200^5683030^Ejaculation Treatment by Nurse Luna with her Bursting Tits, in a Sexual Treatment Ward! VR ver. Demo
+1796947200^5684130^MAGAEA Demo
+1796947200^5684830^Untitled Telemetry App Demo
+1796947200^5685920^DETONUMBER! Demo
+1796947200^5686890^Hammerline Demo
+1796947200^5688330^Gravitonia Demo
+1796947200^5689410^Unstapled Demo
+1796947200^5692720^Case Dracula Demo
+1796947200^5696940^IoniaCrusader Demo
+1796947200^5699130^Out of Delivery Demo
+1796947200^5699310^The Cat Tower: Ascension Demo
+1796947200^5702290^入侵 Demo
+1796947200^5702320^11 Seconds Demo
+1796947200^5703640^Chinese Chef Simulator Demo
+1796947200^5709930^Eat First Demo
+1796947200^5712230^Too Many Cards: Tidy Up Your Monster Sanctuary Demo
+1796947200^5734740^ALL PASSENGERS BUCKLE UP Demo
+1796947200^5734760^Take Back the Canal, Take Me Demo
+1796947200^5735860^Resign to Ascend Demo
+1796947200^5736550^The G.O.A.T. Demo
+1796947200^5763660^Fish fights back Demo
+1796947200^5764120^Tertiary: Villager #3 Demo
+1796947200^5765730^Wheels Optional Demo
+1796947200^5766510^垂钓大师 Demo
+1796947200^5767790^For Those Who Follow Demo
+1796947200^5768610^The Blackiron Tithe Demo
+1796947200^5768660^Shut the Door Demo
+1796947200^5768710^The Brothers Secret Demo
+1796947200^5769670^Sorted & Sent Demo
+1796947200^5769950^Star Stranded Scrappers Demo
+1796947200^5770140^Safe Harbour Demo
+1796947200^5770200^Deck the Halls Demo
+1796947200^5770480^Polybreaker Demo
+1796947200^5771000^LIEDOKU Demo
+1796947200^5771600^Drop Quest Demo
+1796947200^5771830^Plastic Ocean Demo
+1796947200^5772200^ClockRoom Demo
+1796947200^5773370^Gate Busters Demo
+1796947200^5773680^The Artist Demo
+1796947200^5774640^Bergtagen Demo
+1796947200^5774730^Standing Eight Demo
+1796947200^5774880^Faryn Demo
+1796947200^5775020^A Love Like Broken Glass Demo
+1796947200^5775480^Bound By Insanity Demo
+1796947200^5776540^Promise Everything: Civics Library
+1796947200^5776850^The Beauty's Plan - Mahjong Demo
+1796947200^5778350^BIDTOWN: The Tycoon Board Game Demo
+1796947200^5778520^Gaksu: Crafting Woodblock Prints Demo
+1796947200^5778750^Alice’s Archive Demo
+1796947200^5779220^Incremental Boss Demo
+1796947200^5779520^Have You Tried Rebooting?: A Satirical IT RPG Demo
+1796947200^5779970^无尽的冒险2 Demo
+1796947200^5780780^Parrot Dice Demo
+1796947200^5781020^Taso Idle Demo
+1796947200^5781140^Moravian Moonshine Demo
+1796947200^5781180^Snip Snip Sheep Demo
+1796947200^5783160^Sudoku Infinity Demo
+1796947200^5786510^Bird Brigade Demo
+1796947200^5787710^Neckkeys Revenge Demo
+1796947200^5787920^Samurai Pets Demo
+1796947200^5789420^Pocket Post. Demo
+1796947200^5791470^高校野球2100 Demo
+1796947200^5792030^Cyclops Rig Demo
+1796947200^5795050^Idle Pop Demo
+1796947200^5795800^Carland: Drifter Demo
+1796947200^5797640^SCRAPSODY Demo
+1796947200^5799250^Below the Ashes Demo
+1796947200^5802360^澱 —— 夜番 Demo
+1796947200^5805640^Pinsolvent Demo
+1796947200^5807100^Fracht rollt - Kein Auftrag bleibt liegen Demo
+1796947200^5808770^逆旋 Demo
+1796947200^5809100^Rogue Tithe Demo
+1796947200^5810760^同泥玩 Demo
+1796947200^5813900^DomiDomiDomino Demo
+1796947200^5814490^AquaScape Desk Demo
+1796947200^5816180^Suits & Stallions Demo
+1796947200^5817790^The Age of Miners Demo
+1796947200^5819440^DP-47 Demo
+1796947200^5819660^ALOES Tactics Demo
+1796947200^5819810^The Vile Dungeon of Cairnmoor Demo
+1796947200^5820350^Broadcast Storm Demo
+1796947200^5821750^Po Una: Idle Tower RPG Demo
+1796947200^5822570^Dig Until Quiet Demo
+1796947200^5823510^KickingBottle Demo
+1796947200^5825290^Chaos Workshop Demo
+1796947200^5825880^ReelBreaker Demo
+1796947200^5854560^Crop Guardian Demo
+1797033600^2818050^ИОН.А Demo
+1797033600^4412260^Code Nodes Demo
+1797033600^5185930^Monster Girl Survivor Demo
+1797033600^5186790^トコのトムトムランド Demo
+1797033600^5320470^Card Kingdom Demo
+1797033600^5467610^Wild Warlocks Demo
+1797033600^5499280^Breeding Wars Demo
+1797033600^5501370^The Shame of a Dog Demo
+1797033600^5507010^TideLight Demo
+1797033600^5543700^THE DEAD FRONT Demo
+1797033600^5548810^Frutiverse Demo
+1797033600^5564810^Hormuz, Hold Me Demo
+1797033600^5590490^No Sleep Tonight Demo
+1797033600^5597600^CastleBonk Demo
+1797033600^5606080^Echika's ETICA Demo
+1797033600^5607530^ATROPHY Demo
+1797033600^5613790^SCRAP RECLAIM Demo
+1797033600^5614130^Same Day Tycoon Demo
+1797033600^5614890^SoulMarkWalker Demo
+1797033600^5616040^EQUIRE Demo
+1797033600^5628930^Nadas Demo
+1797033600^5633080^Loaded Bones Demo
+1797033600^5642210^Cook Up a Fight Demo
+1797033600^5654750^Can Your AI Run a Company? Demo
+1797033600^5662030^Suzie Can Do It Demo
+1797033600^5664860^FROG IS CRIME Demo
+1797033600^5672610^LastWard Demo
+1797033600^5675590^TRACK RECORD: Music Career Tycoon Demo
+1797033600^5676110^Space way: Echo of the Galaxy Demo
+1797033600^5678200^RiseToTheRecipe Demo
+1797033600^5684740^Chitin Demo
+1797033600^5685710^After-Hours Dungeon Demo
+1797033600^5691970^Femme Fury(Pure Classic Simple Action Game) Demo
+1797033600^5694430^Coral Idyll Demo
+1797033600^5695710^Hose to Mars Demo
+1797033600^5699650^Doomsbell Demo
+1797033600^5712050^Victory's Grave: Air Cav Demo
+1797033600^5712640^Dino Idle: Apex Hunt Demo
+1797033600^5743820^Way Out Demo
+1797033600^5744350^Valliberum Chess Battles Demo
+1797033600^5762550^Oakhollow: A Hero's Tale Demo
+1797033600^5763870^Click through Earth Demo
+1797033600^5764150^Yokai Koi-Koi Demo
+1797033600^5765610^SEND’N’CASE Demo
+1797033600^5766210^Tour - Chess Puzzles Demo
+1797033600^5769460^Velthurin Demo
+1797033600^5772880^Snoutbreak Demo
+1797033600^5773630^The Girl Upstairs: She Moved In Because of a Leak Demo
+1797033600^5774630^Kingsbane Demo
+1797033600^5782800^Po10tions: Silver Path Demo
+1797033600^5784210^Hapervil Demo
+1797033600^5784270^Kaiju Ace Demo
+1797033600^5784350^Foldline Demo
+1797033600^5784670^Archipelago Voyage: Routes & Conquest Demo
+1797033600^5785080^Loon Air: The Rescue Team Demo
+1797033600^5789540^Oreflow Demo
+1797033600^5792950^Purple Tape Demo
+1797033600^5793130^Abyssal Starfeast Demo
+1797033600^5793900^Pelota Demo
+1797033600^5794280^ANDALAS : Realms of Eternal Lights Demo
+1797033600^5795720^A simple game about Coin Collecting Demo
+1797033600^5799020^King of Windows Demo
+1797033600^5804580^Penguin Trails Together Demo
+1797033600^5813500^The Unseated Demo
+1797033600^5815790^Neon Arcology Demo
+1797033600^5816640^Ore A Billion Demo
+1797033600^5817720^动物旋律：专注时光 Demo
+1797033600^5819650^Baopu: The Alchemist's Ledger Demo
+1797033600^5820520^Kicked Out Demo
+1797033600^5822680^Desktop Sisypuss Demo
+1797033600^5822930^Retro Party Demo
+1797033600^5823480^Evertrail Idle Demo
+1797033600^5824110^Escape the Apocalypse Demo
+1797033600^5826740^Ashes of Village Demo
+1797033600^5827570^Vanta Squadron Demo
+1797033600^5829700^猫猫叠叠叠 Demo
+1797033600^5833510^Pocket Pasture Demo
+1797033600^5834610^NovaSaurs Demo
+1797033600^5837190^Plant These Trees Demo
+1797033600^5837500^Whity Falls Demo
+1797033600^5841340^Dig Through a Mountain Demo
+1797120000^4507330^Into the Rootforge Demo
+1797120000^4692300^When I'm Not Drawing Demo
+1797120000^4901410^レイチェルの思い出 Demo
+1797120000^5265690^Regicide Demo
+1797120000^5308850^Dispatch Dash Demo
+1797120000^5350350^Ruins of Aloryith Demo
+1797120000^5397010^Hivewalker Demo
+1797120000^5428810^嘶叫门徒YellingDisciple Demo
+1797120000^5444830^Toast Flipper Demo
+1797120000^5477450^Drift Riot Demo
+1797120000^5484720^八阵牌：三国 Demo
+1797120000^5607930^Ante Coven: Poker Defense Demo
+1797120000^5613540^The Lode Demo
+1797120000^5617040^Wordhood Demo: Incremental City from a Word Search
+1797120000^5619650^Off-Road With Your Friends Demo
+1797120000^5624750^Forsakia Demo
+1797120000^5639340^Splitbeat Demo
+1797120000^5667480^Guildmaster’s Quest Demo
+1797120000^5669810^Hentai PromisedLand Demo
+1797120000^5678070^The Korridor Demo
+1797120000^5698370^Epokborn: From Stone to the Stars Demo
+1797120000^5702390^Steal This Station Demo
+1797120000^5714940^HyperHandball Preview
+1797120000^5715220^Crusaders vs One Billion Demons Demo
+1797120000^5732200^Cube City Demo
+1797120000^5763460^Femboy Futa Mansion Demo
+1797120000^5766270^Drill, Baby, Drill, My Love Demo
+1797120000^5766800^2026: Resisters Demo
+1797120000^5779510^Cowmouflage Demo
+1797120000^5790510^Escape Your Boss Demo
+1797120000^5791810^Dig Me Out Demo
+1797120000^5792090^Go: Scholar's Garden Demo
+1797120000^5794400^Tidevand: A Cozy Fishing Adventure Demo
+1797120000^5797280^Zoom Out Demo
+1797120000^5797810^My Dream Gym: Sandbox Demo
+1797120000^5808260^Pharm Fun Demo
+1797120000^5808380^Cityterium Demo
+1797120000^5810620^Dust & Deck Demo
+1797120000^5814980^MELISA Demo
+1797120000^5819480^Until You’re Better Demo
+1797120000^5820030^Decisive Waters Demo
+1797120000^5820210^Curling Simulator Demo
+1797120000^5820480^Finheritance Demo
+1797120000^5822390^Coins Enough Demo
+1797120000^5823660^Farming Rush Demo
+1797120000^5824540^BlueRock: Financial Odyssey Demo
+1797120000^5824730^Hallmoot: Manage Your Fief Demo
